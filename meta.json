@@ -1,0 +1,19 @@
+{
+  "num": 42,
+  "title": "The Ultimate Prompt Engineering Arena",
+  "concept": "Prompt engineering",
+  "summary": "Score prompts for clarity, role, and constraints.",
+  "kind": "prompt_arena",
+  "labels": [
+    "weak",
+    "strong"
+  ],
+  "demo_map": {
+    "weak": "weak prompt",
+    "strong": "strong prompt"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
